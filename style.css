@@ -1,7 +1,7 @@
 :root {
-  --ink: #1b1b1f;          /* контуры и текст */
-  --card: #ffffff;         /* фон карточек */
-  --soft: #5c5c66;         /* серый текст */
+  --ink: #1b1b1f;          
+  --card: #ffffff;  
+  --soft: #5c5c66;  
   --line: 2.5px solid var(--ink);
   --shadow: 5px 5px 0 var(--ink);
 
@@ -9,7 +9,6 @@
   --font-text: "Manrope", Arial, sans-serif;
 }
 
-/* Цвет сайта меняется по погоде (класс у body ставит JavaScript) */
 .theme-sunny  { --bg: #ffd84d; --accent: #ff9b7a; --tint: #fff1c2; --on-bg: #1b1b1f; }
 .theme-cloudy { --bg: #c9d3e6; --accent: #a9b8f5; --tint: #e6ebf5; --on-bg: #1b1b1f; }
 .theme-rainy  { --bg: #6f9cf2; --accent: #b9d0ff; --tint: #dce8ff; --on-bg: #1b1b1f; }
