@@ -6,7 +6,7 @@
 
 * Посмотреть сайт: [aisha-orozbekova.github.io/Dress-for-the-Sky](https://aisha-orozbekova.github.io/Dress-for-the-Sky/)
 * Посмотреть макет: [figma.com/design/KQ07dRa6OC9bKj5zzbvlyd](https://www.figma.com/design/KQ07dRa6OC9bKj5zzbvlyd)
-* Презентация: `<ссылка на Google Drive>`
+* Презентация: [Google Drive](https://drive.google.com/file/d/1xqmSczy2oWoEZ2OzcUHz3Ar4I9li0ACs/view?usp=sharing)
 
 ## 🛠 Технологии
 
