@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dress for the Sky — weather what to wear</title>
+  <link rel="icon" href="img/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-sunny">
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <img src="img/logo.svg" alt="Logo">
+        <span>Dress for the Sky</span>
+      </a>
+
+      <form class="search" id="searchForm">
+        <img src="img/search.svg" alt="" class="search-icon">
+        <input type="text" id="searchInput" class="search-input" placeholder="Search city…" autocomplete="off">
+        <ul class="suggestions" id="suggestions" hidden></ul>
+      </form>
+
+      <div class="units">
+        <button class="unit-button active" id="celsiusButton">°C</button>
+        <button class="unit-button" id="fahrenheitButton">°F</button>
+      </div>
+
+      <button class="btn-round" id="locationButton" title="My location">
+        <img src="img/location.svg" alt="My location">
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <div class="saved" id="savedCities"></div>
+
+    <p class="message" id="message" hidden></p>
+
+    <div class="grid">
+
+      <section class="card now">
+        <div class="now-top">
+          <div>
+            <h1 class="city" id="cityName">—</h1>
+            <p class="date" id="dateText">Loading…</p>
+          </div>
+          <button class="btn-round" id="saveButton" title="Save city">
+            <img src="img/star.svg" alt="Save city" id="saveIcon">
+          </button>
+        </div>
+
+        <div class="now-main">
+          <img src="img/sun.svg" alt="" class="now-icon" id="nowIcon">
+          <p class="temp"><span id="nowTemp">--</span>°</p>
+        </div>
+
+        <p class="condition" id="nowCondition">—</p>
+        <div class="now-bottom">
+          <span>Feels like <b id="feelsLike">--°</b></span>
+          <span>H: <b id="tempMax">--°</b></span>
+          <span>L: <b id="tempMin">--°</b></span>
+        </div>
+      </section>
+
+      <section class="card wear">
+        <h2 class="card-title">What to wear</h2>
+        <p class="wear-text" id="wearText">—</p>
+        <p class="umbrella" id="umbrellaText">—</p>
+        <div class="wear-items" id="wearItems"></div>
+      </section>
+
+      <section class="card air">
+        <h2 class="card-title">Air quality</h2>
+        <div class="air-row">
+          <p class="air-value" id="airValue">--</p>
+          <p class="air-level" id="airLevel">—</p>
+        </div>
+        <div class="air-bar"><div class="air-fill" id="airFill"></div></div>
+        <p class="air-details">PM2.5 <b id="pm25">--</b> · PM10 <b id="pm10">--</b> µg/m³</p>
+      </section>
+
+      <section class="card details">
+        <div class="detail">
+          <img src="img/wind.svg" alt="">
+          <p>Wind</p>
+          <b id="wind">-- km/h</b>
+        </div>
+        <div class="detail">
+          <img src="img/humidity.svg" alt="">
+          <p>Humidity</p>
+          <b id="humidity">--%</b>
+        </div>
+        <div class="detail">
+          <img src="img/uv.svg" alt="">
+          <p>UV index</p>
+          <b id="uv">--</b>
+        </div>
+        <div class="detail">
+          <img src="img/sunrise.svg" alt="">
+          <p>Sunrise</p>
+          <b id="sunrise">--:--</b>
+        </div>
+        <div class="detail">
+          <img src="img/sunset.svg" alt="">
+          <p>Sunset</p>
+          <b id="sunset">--:--</b>
+        </div>
+      </section>
+    </div>
+    <section class="card hourly">
+      <h2 class="card-title">Next 24 hours</h2>
+      <div class="hourly-scroll">
+        <div class="hourly-list" id="hourlyList"></div>
+        <!-- График температуры (рисуется в JavaScript) -->
+        <svg class="chart" id="chart"></svg>
+      </div>
+    </section>
+    <section class="card daily">
+      <h2 class="card-title">7-day forecast</h2>
+      <ul class="daily-list" id="dailyList"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">Made by Aisha Orozbekova</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
